@@ -1,0 +1,93 @@
+.tournament-bracket-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.tournament-bracket-container h2 {
+  color: #0056b3;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.game-selector {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.game-selector label {
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.game-selector select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.bracket-display {
+  display: flex;
+  justify-content: center; /* Center the rounds */
+  gap: 20px; /* Space between round columns */
+  overflow-x: auto; /* Allow horizontal scrolling if many rounds */
+  padding-bottom: 10px;
+}
+
+.round-column {
+  flex: 0 0 auto; /* Prevent columns from growing/shrinking */
+  width: 250px; /* Fixed width for each round column */
+  background-color: #f8f8f8;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.round-column h3 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.matches-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Space between matches in a round */
+}
+
+.match-card {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 10px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.match-card .match-teams {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.match-card .match-teams .winner {
+  color: #28a745; /* Green for winner */
+}
+
+.match-card .match-info {
+  font-size: 0.85em;
+  color: #777;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 5px;
+  margin-top: 5px;
+}
+
+.match-card .match-winner {
+  font-weight: bold;
+  color: #28a745;
+  margin-top: 5px;
+}
